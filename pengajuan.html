@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ajukan Kegiatan | SiAju Ormawa</title><link rel="stylesheet" href="css/style.css"></head>
+<body><aside class="sidebar"><div class="brand"><div class="brand-icon">S</div><div><h2>SiAju Ormawa</h2><p>Sistem Pengajuan Kegiatan</p></div></div><p class="menu-title">MENU UTAMA</p><nav class="menu"><a href="dashboard-pengurus.html">▦ Dashboard</a><a class="active" href="pengajuan.html">📝 Ajukan Kegiatan</a><a href="ringkasan.html">📋 Ringkasan Pengajuan</a><a href="status.html">📊 Status Pengajuan</a><a href="inbox.html">✉ Inbox Pembina</a></nav></aside>
+<main class="main"><header class="topbar"><div><h3>Ajukan Kegiatan</h3><p class="crumb">SiAju Ormawa / Pengurus / Ajukan Kegiatan</p></div><div class="user"><div class="avatar">RA</div><span>Rahmadani · Pengurus</span></div></header>
+<section class="content"><div class="page-heading"><h1>Formulir Pengajuan Kegiatan</h1><p>Lengkapi informasi kegiatan organisasi dengan benar sebelum mengirimkan pengajuan kepada pembina.</p></div><div class="notice"><strong>Perhatian:</strong> Pastikan data kegiatan dan dokumen yang dilampirkan sudah benar. Kolom bertanda <strong>*</strong> wajib diisi.</div>
+<form id="proposalForm">
+<section class="card"><h2 class="card-title">Informasi Organisasi</h2><p class="card-subtitle">Identitas organisasi yang mengajukan kegiatan.</p><div class="form-grid">
+<div class="field"><label>Nama organisasi <span>*</span></label><input name="organization" required placeholder="Contoh: Himpunan Mahasiswa Informatika"></div>
+<div class="field"><label>Nama ketua/pengurus pengaju <span>*</span></label><input name="leader" required placeholder="Nama lengkap"></div>
+<div class="field"><label>NIM <span>*</span></label><input name="studentId" required placeholder="Masukkan NIM"></div>
+<div class="field"><label>Email aktif <span>*</span></label><input name="email" type="email" required placeholder="nama@email.com"></div></div></section>
+<section class="card"><h2 class="card-title">Detail Kegiatan</h2><p class="card-subtitle">Informasi utama kegiatan yang akan dilaksanakan.</p><div class="form-grid">
+<div class="field full"><label>Nama kegiatan <span>*</span></label><input name="eventName" required placeholder="Masukkan nama kegiatan"></div>
+<div class="field"><label>Jenis kegiatan <span>*</span></label><select name="category" required><option value="">Pilih jenis kegiatan</option><option>Seminar</option><option>Workshop / Pelatihan</option><option>Lomba</option><option>Pengabdian Masyarakat</option><option>Rapat Kerja</option><option>Kegiatan Lainnya</option></select></div>
+<div class="field"><label>Perkiraan jumlah peserta <span>*</span></label><input name="participants" type="number" min="1" required placeholder="Contoh: 100"></div>
+<div class="field"><label>Tanggal kegiatan <span>*</span></label><input name="startDate" type="date" required></div>
+<div class="field"><label>Tanggal selesai <span>*</span></label><input name="endDate" type="date" required></div>
+<div class="field full"><label>Tempat / lokasi kegiatan <span>*</span></label><input name="location" required placeholder="Contoh: Aula Kampus"></div>
+<div class="field full"><label>Deskripsi dan tujuan kegiatan <span>*</span></label><textarea name="description" required placeholder="Jelaskan latar belakang, tujuan, dan gambaran kegiatan..."></textarea></div></div></section>
+<section class="card"><h2 class="card-title">Dokumen Pendukung</h2><p class="card-subtitle">Pilih berkas proposal dan dokumen tambahan jika diperlukan.</p><div class="form-grid">
+<div class="field"><label>Dokumen proposal (PDF) <span>*</span></label><input id="proposal" name="proposal" type="file" accept=".pdf" required><span class="hint">Format PDF, maksimal 5 MB untuk prototipe.</span></div>
+<div class="field"><label>Dokumen pendukung</label><input id="supporting" name="supporting" type="file" accept=".pdf,.jpg,.jpeg,.png"><span class="hint">Opsional: surat, poster, atau dokumen pendukung.</span></div></div>
+<p class="required-note">* Wajib diisi. Data teks disimpan secara lokal di browser pada prototipe ini.</p><div class="actions"><a class="btn btn-secondary" href="dashboard-pengurus.html">Batal</a><button class="btn btn-primary" type="submit">Kirim Pengajuan →</button></div>
+<div class="result" id="result" aria-live="polite"><h3>✓ Pengajuan berhasil disimpan di prototipe</h3><p>Data teks tersimpan di browser ini. Data belum dikirim ke server/admin dan file belum diunggah.</p><dl id="summary"></dl><div class="actions"><a class="btn btn-primary" href="ringkasan.html">Lihat Ringkasan →</a></div></div>
+</section></form></section><footer class="footer">© 2026 SiAju Ormawa</footer></main><script src="js/app.js"></script></body></html>

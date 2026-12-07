@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard Pengurus | SiAju Ormawa</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<aside class="sidebar"><div class="brand"><div class="brand-icon">S</div><div><h2>SiAju Ormawa</h2><p>Sistem Pengajuan Kegiatan</p></div></div>
+<p class="menu-title">MENU UTAMA</p><nav class="menu">
+<a class="active" href="dashboard-pengurus.html">▦ Dashboard</a><a href="pengajuan.html">📝 Ajukan Kegiatan</a><a href="ringkasan.html">📋 Ringkasan Pengajuan</a><a href="status.html">📊 Status Pengajuan</a><a href="inbox.html">✉ Inbox Pembina</a></nav>
+<p class="menu-title">AKUN</p><nav class="menu"><a href="#profil">👤 Profil Pengurus</a><a href="#bantuan">❔ Bantuan</a></nav><div class="sidebar-bottom"><a href="index.html">↪ Keluar dari Sistem</a></div></aside>
+<main class="main"><header class="topbar"><div><h3>Dashboard Pengurus</h3><p class="crumb">SiAju Ormawa / Dashboard</p></div><div class="user"><div class="avatar">RA</div><span>Rahmadani · Pengurus</span></div></header>
+<section class="content"><div class="welcome"><div><h1>Selamat Datang, Rahmadani! 👋</h1><p>Kelola pengajuan kegiatan organisasi mahasiswa dengan mudah dan praktis.</p></div><div class="date" id="currentDate"></div></div>
+<div class="section-heading"><div><h2>Ringkasan Pengajuan</h2><p>Informasi pengajuan kegiatan organisasi kamu.</p></div></div>
+<div class="stats"><div class="stat-card"><div class="stat-top"><div class="stat-icon blue">📄</div></div><h3 id="totalCount">0</h3><p>Total Pengajuan</p></div><div class="stat-card"><div class="stat-top"><div class="stat-icon orange">⏳</div></div><h3 id="pendingCount">0</h3><p>Menunggu Persetujuan</p></div><div class="stat-card"><div class="stat-top"><div class="stat-icon green">✓</div></div><h3>0</h3><p>Pengajuan Disetujui</p></div><div class="stat-card"><div class="stat-top"><div class="stat-icon red">↻</div></div><h3>0</h3><p>Perlu Revisi</p></div></div>
+<div class="section-heading"><div><h2>Akses Cepat</h2><p>Pilih menu untuk mengelola kegiatan organisasi.</p></div></div>
+<div class="quick-actions"><a class="action-card" href="pengajuan.html"><div class="action-icon">📝</div><h3>Ajukan Kegiatan</h3><p>Buat pengajuan kegiatan organisasi dan lengkapi dokumen persyaratan.</p><span class="action-link">Buat Pengajuan →</span></a><a class="action-card" href="ringkasan.html"><div class="action-icon">📋</div><h3>Ringkasan Pengajuan</h3><p>Lihat informasi dan detail pengajuan kegiatan organisasi.</p><span class="action-link">Lihat Ringkasan →</span></a><a class="action-card" href="status.html"><div class="action-icon">📊</div><h3>Status Pengajuan</h3><p>Pantau perkembangan proses persetujuan kegiatan kamu.</p><span class="action-link">Lihat Status →</span></a></div>
+<div class="bottom-grid"><section class="panel"><div class="panel-header"><h3>Pengajuan Terbaru</h3><a href="ringkasan.html">Lihat Semua →</a></div><div class="table-wrapper"><table id="submissionTable"><thead><tr><th>NAMA KEGIATAN</th><th>ORGANISASI</th><th>TANGGAL</th><th>STATUS</th></tr></thead><tbody></tbody></table></div></section>
+<section class="panel"><div class="panel-header"><h3>Aktivitas Terbaru</h3><a href="inbox.html">Inbox →</a></div><div class="activity"><div class="activity-icon">✉</div><div><h4>Inbox Pembina</h4><p>Periksa pesan dan catatan dari pembina di menu Inbox.</p></div></div><div class="activity"><div class="activity-icon">✓</div><div><h4>Tips Pengajuan</h4><p>Pastikan proposal sudah lengkap sebelum dikirim.</p></div></div></section></div></section><footer class="footer">© 2026 SiAju Ormawa · Sistem Pengajuan Kegiatan Organisasi Mahasiswa</footer></main>
+<script src="js/app.js"></script><script>
+const submissions=JSON.parse(localStorage.getItem("siajOrmawaSubmissions")||"[]");
+document.getElementById("totalCount").textContent=submissions.length;
+document.getElementById("pendingCount").textContent=submissions.filter(x=>x.status==="Menunggu pemeriksaan").length;
+</script></body></html>
